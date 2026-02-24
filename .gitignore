@@ -6,5 +6,9 @@ venv/
 dist/
 *.egg-info/
 
+# Generated output
+data/
+*.png
+
 # Go
 golang/api-integration-examples
